@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro De Alunos</title>
+    <link rel="stylesheet" href="Cadastro.css">
+</head>
+<body>
+       <div class="hero">
+
+        <aside class="menu">
+
+            <h2>Telas de Cadastro</h2>
+
+            <nav>
+                <a href="CadastroTurma.html">Turmas</a>
+                <a href="CadastroAluno.html">Alunos</a>
+                <a href="CadastroProjeto.html">Projetos</a>
+                <a href="index.html">Sair</a>
+            </nav>
+
+        </aside>
+
+
+        <main class="conteudo">
+
+            <header>
+                <h1>Cadastro de Alunos</h1>
+            </header>
+
+            <section class="formulario">
+
+                <h2>Dados do Aluno</h2>
+
+                <form>
+
+                    <div>
+
+                        <div class="campo">
+                            <label for="nomeAluno">Nome do Aluno</label>
+                            <input type="text" id="nomeAluno" placeholder="Digite o nome do aluno" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="turmaAluno">Turma</label>
+                            <input type="text" id="turmaAluno" placeholder="Digite a turma" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="tecnologia">Tecnologia</label>
+                            <input type="text" id="tecnologia" placeholder="Ex: HTML, CSS, C#">
+                        </div>
+
+                        <div class="campo">
+                            <label for="atuacao">Área de atuação</label>
+                            <input type="text" id="atuacao" placeholder="Ex: Front-end, Back-end">
+                        </div>
+
+                        <div class="campo">
+                            <label for="habilidades">Habilidades</label>
+                            <input type="text" id="habilidades" placeholder="Descreva as habilidades do aluno">
+                        </div>
+
+                        <div class="campo">
+                            <label for="ferramentas">Ferramentas que conhece</label>
+                            <input type="text" id="ferramentas" placeholder="Ex: Visual Studio, Git, Figma">
+                        </div>
+
+                        <div class="campo campo-completo">
+                            <label for="projetosAluno">Projetos</label>
+                            <input type="text" id="projetosAluno" placeholder="Descreva os projetos desenvolvidos">
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="botao">
+                        Cadastrar Aluno
+                    </button>
+
+                </form>
+
+            </section>
+
+    
+
+            <section class="listagem">
+
+                <h2>Alunos Cadastrados</h2>
+
+                <div class="tabela">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Turma</th>
+                                <th>Tecnologia</th>
+                                <th>Área de atuação</th>
+                                <th>Habilidades</th>
+                                <th>Ferramentas</th>
+                                <th>Projetos</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                               <td>Maria Clara</td>
+                               <td>1 DTM</td>
+                               <td>HTML, CSS e JavaScript</td>
+                               <td>Desenvolvimento de Sistemas</td>
+                               <td>Habilidades em Programação</td>
+                               <td>Visual Studio Code, Figma e SQL</td>
+                               <td>Land Pages</td>
+                               <td>✏️🗑️</td>
+                           </tr>
+
+                            <tr>
+                               <td>Ana Julia</td>
+                               <td>1 DTM</td>
+                               <td>HTML, CSS e JavaScript</td>
+                               <td>Desenvolvimento de Sistemas</td>
+                               <td>Habilidades em Programação</td>
+                               <td>Visual Studio Code, Figma e SQL</td>
+                               <td>Projeto Mecânica</td>
+                               <td>✏️🗑️</td>
+                           </tr> 
+                           
+                           <tr>
+                               <td>João Pedro Martins</td>
+                               <td>1 DTM</td>
+                               <td>HTML, CSS e JavaScript</td>
+                               <td>Desenvolvimento de Sistemas</td>
+                               <td>Habilidades em Programação</td>
+                               <td>Visual Studio Code, Figma e SQL</td>
+                               <td>Projeto Site Evento</td>
+                               <td>✏️🗑️</td>
+                           </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro De Turma</title>
+    <link rel="stylesheet" href="Cadastro.css">
+</head>
+<body>
+    
+   <div class="hero">
+
+        <aside class="menu">
+
+            <h2>Telas de Cadastro</h2>
+
+            <nav>
+                <a href="CadastroTurma.html">Turmas</a>
+                <a href="CadastroAluno.html">Alunos</a>
+                <a href="CadastroProjeto.html">Projetos</a>
+                <a href="index.html">Sair</a>
+            </nav>
+
+        </aside>
+
+        <main class="conteudo">
+
+            <header>
+                <h1>Cadastro de Turmas</h1>
+            </header>
+
+            <section class="formulario">
+
+                <h2>Dados da Turma</h2>
+
+                <form >
+
+                    <div>
+
+                        <div class="campo">
+                            <label for="nomeTurma">Nome da Turma</label>
+                            <input type="text" id="nomeTurma" placeholder="Digite o nome da turma" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="alunoTurma">Aluno</label>
+                            <input type="text" id="alunoTurma" placeholder="Digite o nome do aluno"required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="periodo">Período</label>
+                            <select id="periodo" required>
+                                <option value="">Selecione o período</option>
+                                <option value="Manhã">Manhã</option>
+                                <option value="Tarde">Tarde</option>
+                                <option value="Integral">Integral</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="professor">Professor</label>
+                            <input type="text" id="professor" placeholder="Digite o nome do professor" required>
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="botao">
+                        Cadastrar Turma
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <section class="listagem">
+
+                <h2>Turmas Cadastradas</h2>
+
+                <div class="tabela">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Nome da Turma</th>
+                                <th>Aluno</th>
+                                <th>Período</th>
+                                <th>Professor</th> 
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>1 DTM</td>
+                                <td>Maria Clara</td>
+                                <td>Manhã</td>
+                                <td>Bruna</td>  
+                                <td>✏️🗑️</td>
+                            </tr>
+
+                            <tr>
+                                <td>1 DTM</td>
+                                <td>Ana Julia</td>
+                                <td>Tarde</td>
+                                <td>Mario</td>  
+                                <td>✏️🗑️</td>
+                            </tr>
+
+                             <tr>
+                                <td>1 DTM</td>
+                                <td>João Pedro Martins</td>
+                                <td>Tarde</td>
+                                <td>Bruna</td> 
+                                <td>✏️🗑️</td>     
+                            </tr>
+                        
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+</body>

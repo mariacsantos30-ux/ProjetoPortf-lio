@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F4F6F9; 
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+} 
+
+.campo label {
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #8FBFE3;
+}
+
+.campo input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #B9C8D5;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #8FBFE3;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    min-height: 100vh;
+}
+.menu {
+    width: 240px;
+    min-height: 100vh;
+    background-color: #3F1521;
+    padding: 30px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.menu h2 {
+    color: #8FBFE3;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.menu nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px;
+    font-size: 15px;
+}
+
+.conteudo {
+    margin-left: 240px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #8FBFE3;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.formulario {
+    background-color: #3F1521;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.formulario h2,
+.listagem h2 {
+    color: #8FBFE3;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.campo select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #ffffff;
+    outline: none;
+}
+
+.botao {
+    margin-top: 10px;
+    max-width: 220px;
+}
+
+.listagem {
+    background-color: #3F1521;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #DCE3EA;
+}
+
+.tabela {
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: #8FBFE3;
+
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #DCE3EA;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+
+

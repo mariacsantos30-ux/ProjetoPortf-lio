@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro De Projeto</title>
+    <link rel="stylesheet" href="Cadastro.css">
+</head>
+<body>
+
+       <div class="hero">
+
+        <aside class="menu">
+
+            <h2>Telas de Cadastro</h2>
+
+            <nav>
+                <a href="CadastroTurma.html">Turmas</a>
+                <a href="CadastroAluno.html">Alunos</a>
+                <a href="CadastroProjeto.html">Projetos</a>
+                <a href="index.html">Sair</a>
+            </nav>
+
+        </aside>
+
+        <main class="conteudo">
+
+            <header>
+                <h1>Cadastro de Projetos</h1>
+
+            </header>
+
+            <section class="formulario">
+
+                <h2>Dados do Projeto</h2>
+
+                <form id="formProjeto">
+
+                    <div>
+
+                        <div class="campo">
+                            <label for="tituloProjeto">Título do Projeto</label>
+                            <input type="text" id="tituloProjeto" placeholder="Digite o título do projeto" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="descricaoProjeto">Descrição</label>
+                            <input type="text" id="descricaoProjeto" placeholder="Descreva o projeto" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="linkProjeto">Link do Projeto</label>
+                            <input type="url" id="linkProjeto" placeholder="https://exemplo.com" required> 
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="botao">
+                    Cadastrar Projeto
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <section class="listagem">
+
+                <h2>Projetos Cadastrados</h2>
+
+                <div class="tabela">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Título</th>
+                                <th>Descrição</th>
+                                <th>Link</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>Projeto Pokemon</td>
+                                <td>Card informativo do Bulbassauro com imagem, tipo e atributos representados por barras de progresso.</td>
+                                <td><a href="https://mariacsantos30-ux.github.io/Pok-mon/">https://mariacsantos30-ux.github.io/Pok-mon</a></td>
+                                <td>✏️🗑️</td>
+                            </tr>
+
+                            <tr>
+                                <td>Projeto Mecânica</td>
+                                <td>Sistema para gerenciar clientes, veículos e agendamentos de uma oficina mecânica.</td>
+                                <td><a href="https://mariacsantos30-ux.github.io/Front/index.html">https://mariacsantos30-ux.github.io/Front/index.html</a></td>
+                                <td>✏️🗑️</td>
+                            </tr>
+
+                            <tr>
+                                <td>Projeto Site Evento</td>
+                                <td>Página com informações sobre um evento de desenvolvedores e formulário para cadastro dos participantes.</td>
+                                <td><a href="https://mariacsantos30-ux.github.io/SiteEvento/">https://mariacsantos30-ux.github.io/SiteEvento/</a></td>
+                              
+                                <td>✏️🗑️</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+</body>
